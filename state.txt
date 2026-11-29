@@ -1,2 +1,3 @@
 kick:gabepeixe
+twitch:facada
 twitch:paulinholokobr
