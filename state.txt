@@ -1,2 +1,3 @@
-kick:gabepeixe
+kick:coringa
+kick:davyjones
 twitch:alanzoka
