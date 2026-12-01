@@ -1,4 +1,3 @@
 kick:coringa
 kick:davyjones
 kick:paulinholokobr
-twitch:alanzoka
