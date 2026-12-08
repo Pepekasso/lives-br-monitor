@@ -1,3 +1,5 @@
+kick:coringa
 kick:davyjones
 kick:gabepeixe
+kick:paulinholokobr
 twitch:alanzoka
