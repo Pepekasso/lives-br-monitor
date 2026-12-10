@@ -1,3 +1,4 @@
 kick:coringa
 kick:gabepeixe
-twitch:alanzoka
+kick:paulinholokobr
+twitch:facada
