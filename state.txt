@@ -1,4 +1,3 @@
-kick:davyjones
 twitch:alanzoka
 twitch:facada
 twitch:paulinholokobr
